@@ -38,5 +38,11 @@ const routes: Routes = [
 
 ![Структура проекта](https://github.com/flexhamp/Registration-and-authorization-service-ui/blob/master/images/project-structure.png)
 
-openapi - для файлов спецификации
-src/app/api - содержит сгенерированные файлы спецификации (services, models)
+**openapi **- для файлов спецификации
+**src/app/api** - содержит сгенерированные файлы спецификации (services, models)
+**src/app/core** - содержит основные настройки, сервисы, гарды, интерцепторы, модели, интерфейсы и утилиты проекта
+**src/app/modules** - содержит модули проекта
+**src/app/shared** - содержит общие компоненты, пайпы, директивы для всего проекта, и экспортирует их. Также экспортирует в проект сторонние модули (material ...)
+**src/assets** - содержит статику (шрифты, файлы конфигурации, картинки)
+**src/themes** - содержит файлы стилей.
+
