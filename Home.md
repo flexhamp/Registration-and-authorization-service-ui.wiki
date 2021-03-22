@@ -63,5 +63,6 @@ Api для проекта должно генерироваться из фай�
 
 Обращение к api реализовать через корные сервисы
 
-[https://github.com/flexhamp/Registration-and-authorization-service-ui/blob/master/api/api.yaml](Файл спецификации)
+
+[Файл спецификации](https://github.com/flexhamp/Registration-and-authorization-service-ui/blob/master/api/api.yaml)
 
