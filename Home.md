@@ -63,6 +63,7 @@ Api для проекта должно генерироваться из фай�
 
 Обращение к api реализовать через корные сервисы
 
+Стратегии обнаружения изменений (ChangeDetectionStrategy): OnPush
 
 [Файл спецификации](https://github.com/flexhamp/Registration-and-authorization-service-ui/blob/master/api/api.yaml)
 
