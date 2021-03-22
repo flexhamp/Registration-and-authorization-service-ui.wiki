@@ -34,6 +34,9 @@ const routes: Routes = [
 Пункт 2 отображать только если пользователь авторизован
 
 
+# Структура проекта
 
+![Структура проекта](https://github.com/flexhamp/Registration-and-authorization-service-ui/blob/master/images/project-structure.png)
 
-
+openapi - для файлов спецификации
+src/app/api - содержит сгенерированные файлы спецификации (services, models)
